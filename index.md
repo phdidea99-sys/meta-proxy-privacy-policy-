@@ -87,6 +87,6 @@
 <p>We may update this policy when the app changes. The date at the top shows the latest version. Significant changes will also be described in the app's release notes.</p>
 
 <h2>12. Contact</h2>
-<p>[DEVELOPER NAME]<br>Email: [YOUR EMAIL ADDRESS]</p>
+<p>MD RASEL PHD<br>Email: mdraselphd2@gmail.com</p>
 </body>
 </html>
